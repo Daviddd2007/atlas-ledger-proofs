@@ -1,7 +1,8 @@
 # Chain
 
-Latest: **2026-12-08**, 777 facts, chain `05faa5a8220a1c246b69dd45ac6d62380e291c8baaaeed3ef284c27e7f32ed25`
+Latest: **2026-12-09**, 7,265 facts, chain `0fa8f6c59d20f563796203fa3331575948254e0c559cc351ac1f559b90929d2b`
 
 | Day | Facts | Added | Chain |
 |---|---:|---:|---|
+| 2026-12-09 | 7,265 | 6,488 | `0fa8f6c59d20f563796203fa3331575948254e0c559cc351ac1f559b90929d2b` |
 | 2026-12-08 | 777 | 777 | `05faa5a8220a1c246b69dd45ac6d62380e291c8baaaeed3ef284c27e7f32ed25` |
