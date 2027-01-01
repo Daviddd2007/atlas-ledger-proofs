@@ -1,9 +1,10 @@
 # Chain
 
-Latest: **2026-12-31**, 142,291 facts, chain `42bcd683abdd1e009c1361d967fd14f2ad06cc47592fb502320badfffe9db69f`
+Latest: **2027-01-01**, 168,912 facts, chain `d03904cac2a9fcaeca10fe9e27a173c7b5b05b6c3512c1049da5572507d9d5be`
 
 | Day | Facts | Added | Chain |
 |---|---:|---:|---|
+| 2027-01-01 | 168,912 | 26,621 | `d03904cac2a9fcaeca10fe9e27a173c7b5b05b6c3512c1049da5572507d9d5be` |
 | 2026-12-31 | 142,291 | 6,963 | `42bcd683abdd1e009c1361d967fd14f2ad06cc47592fb502320badfffe9db69f` |
 | 2026-12-30 | 135,328 | 3,984 | `aa6a25788c3b657f83e23d3a76041e3307affeb94c1253a2f9ad16ac72f21bdb` |
 | 2026-12-29 | 131,344 | 3,098 | `720c1eba01eac267720e112fedcba5e346e702c4caa81b67fc745db011f16f2a` |
